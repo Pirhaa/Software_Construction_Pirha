@@ -1,0 +1,14 @@
+import java.util*;
+class Series2{
+
+
+
+ public static void main(String[] args){
+   for(int i=500;i>=400;i--){
+
+     println(i);
+   }
+
+
+ }
+}
